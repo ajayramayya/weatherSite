@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous"/>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <script src="https://kit.fontawesome.com/d82fb4f6fd.js" crossorigin="anonymous"></script>
+</head>
+<body class="body">
+    <div class="background">
+        <div class="search-bar">
+            <div class="search-bar-desgin">
+                <input id="userInput" type="search" class="input-style" placeholder="Search City">
+                <div class="click-search-bar" onclick="search()">
+                    <i class="fa-solid fa-magnifying-glass search-style"></i>
+                </div>
+            </div>
+        </div>
+        <div class="full-detail-card">
+            <div class="dashboard-type">
+                <div class="city-details">
+                    <h1 class="cityname" id="cityName">Cityname</h1>
+                    <p class="degree"><span id="temper">24.3</span><sup>o</sup>C</p>
+                    <p class="descrip" id="des">description</p>
+                    <hr/>
+                    <div class="date-div">
+                        <i class="bi bi-calendar2-fill calender-style"></i>
+                        <p class="date-style" id="date">date</p>
+                    </div>
+                    <div class="time-div date-div">
+                        <i class="bi bi-clock-fill calender-style"></i>
+                        <p class="date-style" id="time">time</p>
+                    </div>
+                </div>
+                <div class="coming-days">
+                    <h1 class="coming-heading">Coming 5 Days</h1>
+                    <div class="coming-days-details">
+                        <i class="bi bi-cloud-sun-fill coming-icon-style"></i>
+                        <p class="coming-para"><span id="degreeOne">24.3</span><sup>o</sup>C</p>
+                        <p class="coming-para" id="dayOne">saturday</p>
+                        <p class="coming-para" id="dateOne">2025-11-04</p>
+                    </div>
+                    <div class="coming-days-details">
+                        <i class="bi bi-cloud-sun-fill coming-icon-style"></i>
+                        <p class="coming-para"><span id="degreeTwo">24.3</span><sup>o</sup>C</p>
+                        <p class="coming-para" id="dayTwo">saturday</p>
+                        <p class="coming-para" id="dateTwo">2025-11-04</p>
+                    </div>
+                    <div class="coming-days-details">
+                        <i class="bi bi-cloud-sun-fill coming-icon-style"></i>
+                        <p class="coming-para"><span id="degreeThree">24.3</span><sup>o</sup>C</p>
+                        <p class="coming-para" id="dayThree">saturday</p>
+                        <p class="coming-para" id="dateThree">2025-11-04</p>
+                    </div>
+                    <div class="coming-days-details">
+                        <i class="bi bi-cloud-sun-fill coming-icon-style"></i>
+                        <p class="coming-para"><span id="degreeFour">24.3</span><sup>o</sup>C</p>
+                        <p class="coming-para" id="dayFour">saturday</p>
+                        <p class="coming-para" id="dateFour">2025-11-04</p>
+                    </div>
+                    <div class="coming-days-details">
+                        <i class="bi bi-cloud-sun-fill coming-icon-style"></i>
+                        <p class="coming-para"><span id="degreeFive">24.3</span><sup>o</sup>C</p>
+                        <p class="coming-para" id="dayFive">wednesday</p>
+                        <p class="coming-para" id="dateFive">2025-11-04</p>
+                    </div>
+                </div>
+            </div>
+            <div class="other-sidedetails">
+                <div class="other-topdetails">
+                    <div class="humidity">
+                        <i class="bi bi-moisture humi-icon"></i>
+                        <div class="humi-content">
+                            <h4 class="humi-heading">Humidity</h4>
+                            <p class="humi-para" id="humi">00</p>
+                        </div>
+                    </div>
+                    <div class="pressure humidity">
+                        <i class="bi bi-speedometer humi-icon"></i>
+                        <div class="humi-content">
+                            <h4 class="humi-heading">Pressure</h4>
+                            <p class="humi-para" id="pre">00</p>
+                        </div>
+                    </div>
+                    <div class="feel humidity">
+                        <i class="bi bi-thermometer-sun humi-icon"></i>
+                        <div class="humi-content">
+                            <h4 class="humi-heading">Feels like</h4>
+                            <p class="humi-para" id="feel">00</p>
+                        </div>
+                    </div>
+                    <div class="Visibility humidity">
+                        <i class="bi bi-eye-fill humi-icon"></i>
+                        <div class="humi-content">
+                            <h4 class="humi-heading">Visibility</h4>
+                            <p class="humi-para" id="visi">00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="other-middledetails">
+                    <div class="airindex-div">
+                        <h4 class="airindex-heading">Air Quality Index(AQI)</h4>
+                        <div class="airindex-result">
+                            <i class="bi bi-wind wind-style"></i>
+                            <div class="co-div">
+                                <p class="co-para">CO</p>
+                                <p class="co-result" id="co">3413.5</p>
+                            </div>
+                            <div class="co-div">
+                                <p class="co-para">SO2</p>
+                                <p class="co-result" id="so">3413.5</p>
+                            </div>
+                            <div class="co-div">
+                                <p class="co-para">O3</p>
+                                <p class="co-result" id="o">3413.5</p>
+                            </div>
+                            <div class="co-div">
+                                <p class="co-para">NO2</p>
+                                <p class="co-result" id="no">3413.5</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="suntime-div">
+                        <h4 class="airindex-heading">Sunrise & Sunset</h4>
+                        <div class="sun-timing-div">
+                            <i class="bi bi-brightness-high-fill sun-style"></i>
+                            <div class="suntime-result">
+                                <p class="sunrise-para">Sunrise</p>
+                                <p class="sunrise-time" id="sunRise">6:22:55 AM</p>
+                            </div>
+                            <i class="bi bi-sunset-fill sun-style"></i>
+                            <div class="suntime-result">
+                                <p class="sunrise-para">Sunset</p>
+                                <p class="sunrise-time" id="sunSet">6:22:55 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="other-lastdetails">
+                    <h3 class="last-heading">Today</h3>
+                    <div class="last-lineday-div">
+                        <div class="nineam-div" id="nineAm">
+                            <p class="last-line-para">9:00 AM</p>
+                            <i class="bi bi-cloud-sun-fill lastsun-style"></i>
+                            <p class="last-line-degree"><span id="nineAMChange">24.3</span><sup>o</sup>C</p>
+                        </div>
+                        <div class="nineam-div" id="twelePm">
+                            <p class="last-line-para">12:00 PM</p>
+                            <i class="bi bi-cloud-sun-fill lastsun-style"></i>
+                            <p class="last-line-degree"><span id="twelePmChange">24.3</span><sup>o</sup>C</p>
+                        </div>
+                        <div class="nineam-div" id="threePm">
+                            <p class="last-line-para">3:00 PM</p>
+                            <i class="bi bi-cloud-sun-fill lastsun-style"></i>
+                            <p class="last-line-degree"><span id="threePmChange">24.3</span><sup>o</sup>C</p>
+                        </div>
+                        <div class="nineam-div" id="sixPm">
+                            <p class="last-line-para">6:00 PM</p>
+                            <i class="bi bi-cloud-moon-fill lastsun-style"></i>
+                            <p class="last-line-degree"><span id="sixPmChange">24.3</span><sup>o</sup>C</p>
+                        </div>
+                        <div class="nineam-div" id="ninePm">
+                            <p class="last-line-para">9:00 PM</p>
+                            <i class="bi bi-cloud-moon-fill lastsun-style"></i>
+                            <p class="last-line-degree"><span id="ninePmChange">24.3</span><sup>o</sup>C</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="action.js"></script>
+</body>
+</html>

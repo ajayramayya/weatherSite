@@ -1,0 +1,307 @@
+.body{
+    margin: 0px;
+    background-color: #0a0a0a;
+}
+*{
+    box-sizing: border-box;
+    font-family: "Open Sans";
+}
+.background{
+    background-image: url("pexels-vittoriostaffolani-1250048.jpg");
+    background-attachment: fixed;
+    background-size: cover;
+    padding: 10px;
+}
+.search-bar{
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+
+}
+.search-bar-desgin{
+    background-color: #ffffff;
+    width: 400px;
+    height: 43px;
+    border-radius: 6px;
+    padding-left: 3px;
+
+    display: flex;
+}
+.input-style{
+    height: 40px;
+    width: 350px;
+    outline: none;
+    border: none;
+}
+.click-search-bar{
+    background-color: black;
+    flex-grow: 1;
+    padding: 5px;
+}
+.click-search-bar:hover{
+    cursor: pointer;
+}
+.search-style{
+    color: white;
+    font-size: 24px;
+    padding-top: 2px;
+    padding-left: 8px;
+    border-top-right-radius: 6px;
+    border-bottom-right-radius: 6px;
+}
+
+.full-detail-card{
+    /* border: 1px solid red; */
+    height: 100vh;
+    display: flex;
+    padding: 2px;
+}
+.dashboard-type{
+    /* border: 1px solid blue; */
+    width: 35%;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+.city-details{
+    color: #ffffff;
+    background-color: #787878;
+    padding: 10px;
+    border-radius: 15px;
+}
+.cityname{
+    font-size: 32px;
+    margin-bottom: 7px;
+}
+.degree{
+    font-size: 20px;
+    margin-bottom: 7px;
+}
+.descrip{
+    font-size: 20px;
+}
+hr{
+    background-color: #ffffff;
+}
+.date-div{
+    display: flex;
+    height: 34px;
+    margin-bottom: 9px;
+}
+.calender-style{
+    font-size: 22px;
+    margin-right: 10px;
+}
+.date-style{
+    font-size: 20px;
+    margin-top: 2px;
+}
+.coming-days{
+    color: #ffffff;
+    background-color: #787878;
+    padding: 6px;
+    border-radius: 15px;   
+    /* border: 1px solid red; */
+}
+.coming-heading{
+    font-size: 32px;
+}
+.coming-days-details{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    /* border: 1px solid red; */
+}
+.coming-icon-style{
+    font-size: 37px;
+}
+.coming-para{
+    font-size: 19px;
+    margin-top: 17px;
+}
+.other-sidedetails{
+    padding: 5px;
+    /* border: 3px solid green; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    flex-grow: 1;
+}
+.other-topdetails{
+    /* border: 1px solid red; */
+    display: flex;
+    justify-content: space-between;
+    padding: 4px;
+    flex-wrap: wrap;         /* flex wrap is used here */
+}
+.humidity{
+    color: #ffffff;
+    background-color: #787878;
+    padding: 6px;
+    border-radius: 15px; 
+    display: flex;
+    justify-content: space-between;
+    width: 130px;
+    /* border: 1px solid red; */
+
+}
+/* .humi-content{
+    border: 1px solid red;
+} */
+.humi-icon{
+    font-size: 30px;
+    align-self: center;
+}
+.humi-heading{
+    font-size: 19px;
+    margin-bottom: 0px;
+    margin-top: 15px;
+}
+.humi-para{
+    font-size: 19px;
+}
+.other-middledetails{
+    padding: 5px;
+    display: flex;
+    justify-content: space-between;
+    /* border: 1px solid red; */
+    flex-wrap: wrap;         /*flex wrap used here */
+}
+.airindex-div{
+    color: #ffffff;
+    background-color: #787878;
+    padding: 6px;
+    border-radius: 15px; 
+    width: 48%;  
+    /* border: 1px solid red; */
+}
+.airindex-heading{
+    font-size: 20px;
+}
+.airindex-result{
+    display: flex;
+    justify-content: space-between;
+    /* border: 1px solid red; */
+    flex-wrap: wrap;         /*flex wrap used here*/
+}
+.wind-style{
+    font-size: 24px;
+}
+.co-div{
+    display: flex;
+    flex-direction: column;
+    /* border: 1px solid red; */
+}
+.co-para{
+    margin-bottom: 0px;
+    align-self: center;
+    font-size: 17px;
+}
+.co-result{
+    font-size: 17px;
+}
+.suntime-div{
+    color: #ffffff;
+    background-color: #787878;
+    padding: 6px;
+    border-radius: 15px; 
+    width: 48%;
+    /* border: 1px solid red; */
+}
+.sun-timing-div{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;      /*flex wrap used here*/
+    /* border: 1px solid red; */
+}
+.sun-style{
+    font-size: 40px;
+}
+.suntime-result{
+    /* border: 1px solid red; */
+    width: 65px;
+}
+.sunrise-para{
+    font-size: 18px;
+    margin-bottom: 0px;
+}
+.sunrise-time{
+    font-size: 18px;
+}
+.other-lastdetails{
+    color: #ffffff;
+    /* border: 1px solid white; */
+    padding: 5px;
+    /* flex-wrap: wrap;            flex wrap used here */
+}
+.last-heading{
+    font-size: 30px;
+}
+.last-lineday-div{
+    padding: 5px;
+    /* border: 1px solid red; */
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;            /*flex wrap used here*/
+}
+.nineam-div{
+    background-color: #787878;       /* hide this div if no value */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 10px;
+    padding: 10px;
+    /* border: 1px solid red; */
+}
+.hide{
+    display: none;
+}
+.last-line-para{
+    font-size: 16px;
+    margin-bottom: 0px;
+}
+.lastsun-style{
+    font-size: 35px;
+}
+.last-line-degree{
+    font-size: 17px;
+}
+
+@media only screen and (max-width:767px){
+    .full-detail-card{
+        padding: 20px;
+        flex-direction: column;
+        height: 220vh;
+        justify-content: space-between;
+    }
+    .dashboard-type{
+        flex-grow: 2;
+        align-self: center;
+        width: 80%;
+    }
+    .humidity{
+        width: 150px;
+        margin: 5px;
+    }
+    .other-sidedetails{
+        flex-grow: 1;
+    }
+    .other-middledetails{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .airindex-div{
+        width: 90%;
+        margin: 7px;
+    }
+    .suntime-div{
+        width: 90%;
+        margin: 7px;
+    }
+    .nineam-div{
+        width: 100px;
+        margin: 4px;
+    }
+}
